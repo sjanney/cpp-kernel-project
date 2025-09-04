@@ -1,0 +1,49 @@
+# Advanced Terminal Demo Script
+# This script demonstrates all the cool features
+
+# Change theme to matrix
+theme matrix
+
+# Show package manager
+package list
+
+# Create some files and directories
+mkdir demo_dir
+cd demo_dir
+touch sample.txt
+echo "This is a sample file" > sample.txt
+
+# Show filesystem operations
+ls -la
+pwd
+tree
+
+# Test the Neovim editor
+neovim sample.txt
+
+# Show system monitoring
+monitor
+process
+memory
+uptime
+
+# Test network tools
+network status
+network ping localhost
+
+# Show aliases
+alias
+history
+
+# Search functionality
+search sample
+
+# Change back to default theme
+theme default
+
+# Show final status
+status
+ls
+
+# Exit
+exit
